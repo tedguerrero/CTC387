@@ -1,0 +1,13 @@
+Ted Guerrero
+CTC387
+Midterm Extra Credit
+
+How many hops to Google: six hops
+
+The sl command sends a steam locomotive across the screen. I tried -a afterwards and there are two passengers that are shouting Help! Very creative!
+
+There is no device at the IP address 192.168.15.67 because the ping sent over 500 packets and received zero packets in return.
+
+The full command to see the version is: whoami --version
+The version running on this server is 9.4
+
